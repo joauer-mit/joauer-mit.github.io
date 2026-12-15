@@ -15,6 +15,7 @@ body {
 }
 main, .site-nav { max-width: 56rem; padding: 0 2rem; margin: 0 auto; }
 main { margin-block: clamp(2rem, 5vw, 4rem) 3rem; }
+.home main { margin-top: clamp(1.5rem, 3.5vw, 2.75rem); }
 h1, h2, h3, p, ul { margin: 0; }
 h1, h2, h3 { color: var(--blue); font-family: var(--serif); font-weight: 600; text-wrap: pretty; }
 h1 { font-size: clamp(2.35rem, 5vw, 3.35rem); letter-spacing: -.035em; line-height: 1.08; }
@@ -66,6 +67,7 @@ footer { border-top: 1px solid var(--rule); padding-top: 1rem; margin-top: 3rem;
   border-bottom: 1px solid var(--rule);
   padding: 1.6rem 0 1.1rem;
 }
+.home .site-nav .bar { justify-content: flex-end; }
 .brand { font: 600 1.36rem/1.25 var(--serif); letter-spacing: -.02em; }
 .pages, .jump { display: flex; gap: .5rem 1.6rem; flex-wrap: wrap; font-weight: 500; }
 .site-nav a { text-decoration: none; }
