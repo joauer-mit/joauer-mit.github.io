@@ -11,7 +11,7 @@ body {
   margin: 0;
   background: #FCFBF8;
   color: var(--ink);
-  font: 1.04rem/1.58 "IBM Plex Sans", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  font: 1.04rem/1.58 "Karla", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
 }
 main, .site-nav { max-width: 56rem; padding: 0 2rem; margin: 0 auto; }
 main { margin-block: clamp(2rem, 5vw, 4rem) 3rem; }
