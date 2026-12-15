@@ -14,69 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-
-  
-  <style>
-    :root {
-      --ink: #292D32;
-      --blue: #163F61;
-      --gold: #E9B949;
-      --muted: #56616a;
-      --rule: #d9dcd9;
-      --serif: "Source Serif 4", Georgia, serif;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #FCFBF8;
-      color: var(--ink);
-      font: 1.04rem/1.58 "IBM Plex Sans", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-    }
-    main { max-width: 56rem; padding: 0 2rem; margin: clamp(2rem, 6vw, 5rem) auto 3rem; }
-    h1, h2, h3, p, ul { margin: 0; }
-    h1, h2, h3 { color: var(--blue); font-family: var(--serif); font-weight: 600; text-wrap: pretty; }
-    h1 { font-size: clamp(2.35rem, 5vw, 3.35rem); letter-spacing: -.035em; line-height: 1.08; }
-    h1::after { content: ""; display: block; background: var(--gold); width: 3.6rem; height: 4px; margin: 1rem 0 1.2rem; }
-    a, summary { color: var(--blue); text-decoration: underline; text-decoration-color: #9caeb9; text-underline-offset: .2em; }
-    a:hover, summary:hover { text-decoration: underline 2px var(--gold); }
-    :focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
-    .intro { display: grid; grid-template-columns: minmax(0, 1fr) 12rem; gap: 0 2.6rem; align-items: start; }
-    .headshot { grid-column: 2; grid-row: 1 / 3; width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 4px; }
-    .bio { grid-column: 1; }
-    .bio p + p { margin-top: .8rem; }
-    .contact { display: flex; gap: .5rem 1.4rem; flex-wrap: wrap; margin-top: 1.1rem; font-weight: 500; }
-    .personal { margin-top: 1.55rem; font-size: .98rem; color: var(--muted); }
-    section { margin-top: 2.65rem; }
-    h2 { font-size: 1.75rem; line-height: 1.3; letter-spacing: -.02em; display: flex; gap: 1.2rem; align-items: center; }
-    h2::after { content: ""; height: 1px; background: var(--rule); flex: 1; }
-    ul { list-style: none; padding: 0; }
-    li { margin-top: 1.55rem; }
-    h3 { font-size: 1.24rem; line-height: 1.32; }
-    h3 a { text-decoration: none; }
-    .authors, .presentation { color: var(--muted); font-size: .93rem; margin-top: .24rem; }
-    .presentation { font-style: italic; }
-    .paper-description { margin-top: .38rem; }
-    .materials { display: flex; align-items: baseline; gap: 1.3rem; margin-top: .38rem; font-size: .95rem; font-weight: 500; }
-    .materials summary { display: inline-block; list-style: none; cursor: pointer; padding: .25rem 0; }
-    summary::-webkit-details-marker { display: none; }
-    summary::after { content: " ▸"; }
-    details[open] summary::after { content: " ▾"; }
-    .abstract p { font-size: 1rem; font-weight: 400; margin: .65rem 0 .8rem; padding-left: 1rem; border-left: 2px solid var(--gold); }
-    .materials { position: relative; }
-    .materials > a { position: absolute; left: 6.2rem; top: .25rem; }
-    footer { border-top: 1px solid var(--rule); padding-top: 1rem; margin-top: 3rem; color: var(--muted); font-size: .87rem; }
-    @media (max-width: 720px) {
-      main { padding: 0 1.3rem; }
-      .intro { grid-template-columns: 1fr 23%; gap: 1.3rem 1rem; align-items: center; }
-      .headshot { grid-row: 1; max-width: 7rem; justify-self: end; }
-      h1 { font-size: clamp(1.85rem, 7vw, 2.6rem); }
-      h1::after { margin: .7rem 0 0; }
-      .bio { grid-column: 1 / -1; }
-      .contact { gap: .35rem 1rem; }
-      section { margin-top: 2rem; }
-    }
-  </style>
-
+  <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -94,125 +32,36 @@
   }
   </script>
 </head>
-
 <body>
+  <nav class="site-nav" aria-label="Main">
+    <div class="bar">
+      <a class="brand" href="index.html">Josephine Auer</a>
+      <div class="pages">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="research.html">Research</a>
+        <a href="notes.html">Course notes</a>
+        <a href="Josephine_Auer_CV.pdf" aria-label="CV (PDF)">CV ↗</a>
+      </div>
+    </div>
+  </nav>
   <main>
     <header>
       <div class="intro">
         <h1>Josephine Auer</h1>
-        <img class="headshot" src="/headshot.jpg" alt="Josephine Auer" />
+        <img class="headshot" src="headshot.jpg" alt="Josephine Auer" />
         <div class="bio">
           <p>I’m a PhD student in Economics at MIT. My primary interest is behavioural economics. I use microeconomic theory and experiments to study how psychological factors shape decision-making in markets and organisations. I’m increasingly interested in how people learn from and interact with AI.</p>
           <p>Before MIT, I completed an MPhil in Economics at Oxford as a Rhodes Scholar and studied mathematics, economics, and finance at the University of Queensland.</p>
           <div class="contact">
             <a href="mailto:joauer@mit.edu">joauer@mit.edu</a>
-            <a href="/Josephine_Auer_CV.pdf">CV (PDF)</a>
+            <a href="Josephine_Auer_CV.pdf">CV (PDF)</a>
             <a href="https://www.linkedin.com/in/josephineauer/">LinkedIn</a>
           </div>
         </div>
       </div>
       <p class="personal">I grew up on Australia’s east coast and love the outdoors, particularly our native wildlife and plants. I spent much of my childhood swimming and running competitively, and later ran for Oxford’s athletics and cross-country Blues teams. Some of my favourite running memories include racing the <a href="https://japan-forward.com/racing-the-uk-ekiden-through-160-years-of-ties/">72-mile Ekiden relay</a> from Oxford to Windsor and touring the US with the combined Oxford and Cambridge athletics team on the <a href="https://ouac.org/achilles-club">Achilles Tour</a>. I’m still a bit of a running nerd and love following the sport.</p>
     </header>
-
-    <section>
-      <h2>Working papers</h2>
-      <ul role="list">
-        <li>
-          <h3><a href="https://joauer-mit.github.io/behavioural-consensus-building/ct_behavioral_consensus_paper.pdf">Optimal Bandwagons: Consensus Building with Public Pressure</a></h3>
-          <p class="paper-description">I study when public pressure helps build consensus and when even a sponsor seeking unanimous approval benefits from protecting independent scrutiny.</p>
-          <div class="materials">
-            <details class="abstract">
-              <summary aria-label="Abstract for Optimal Bandwagons">Abstract</summary>
-              <p>I study how a sponsor seeking implementation should organise evidence access and voting order when unanimity is required and voters care about public evaluation. Public pressure has two opposing effects. First, it can make a favourable investigator persuasive, increasing implementation relative to the best one-investigator sequence without pressure. Second, it can eliminate a later investigation on which an earlier endorsement relies, making simultaneous investigation optimal. In larger committees, when every endorsement generates sufficiently strong pressure, all scrutiny must precede the first public endorsement. Under symmetry, procedure design reduces to choosing the size of this initial assessment block. Even a sponsor who values only implementation may therefore optimally complete independent scrutiny before building visible consensus.</p>
-            </details>
-            <a href="https://joauer-mit.github.io/behavioural-consensus-building/ct_behavioral_consensus_paper.pdf" aria-label="Paper PDF for Optimal Bandwagons: Consensus Building with Public Pressure">Paper ↗</a>
-          </div>
-          <p class="presentation">Presented at MIT Organisational Economics Lunch and MIT Behavioural Lunch.</p>
-        </li>
-        <li>
-          <h3><a href="https://arxiv.org/pdf/2603.02456">When Does Static Willingness to Pay Mislead? A Framework for Dynamic Hedonic Valuation</a></h3>
-          <p class="paper-description">I study when habit formation makes conventional estimates of willingness to pay misleading for policy evaluation.</p>
-          <div class="materials">
-            <details class="abstract">
-              <summary aria-label="Abstract for When Does Static Willingness to Pay Mislead">Abstract</summary>
-              <p>Many policies target product attributes such as sugar, caffeine, or alcohol. When habits form over these attributes, current consumption can affect future demand for products containing them. Static willingness to pay may therefore be insufficient to evaluate policies that change consumption over time. I develop a nonparametric revealed-preference framework for dynamic hedonic valuation. An Afriat-type theorem gives necessary and sufficient conditions: the same characteristic shadow values must account for observed prices and support a single concave utility function over current and lagged characteristics. The test distinguishes choices that habits can reconcile from failures of the characteristic-price representation that dynamics cannot repair. In an application to cereal purchases, allowing characteristic habits improves fit relative to matched random choices, while preserving the price restrictions imposed by the characteristics technology.</p>
-            </details>
-            <a href="https://arxiv.org/pdf/2603.02456" aria-label="Paper PDF for When Does Static Willingness to Pay Mislead? A Framework for Dynamic Hedonic Valuation">Paper ↗</a>
-          </div>
-          <p class="presentation">Presented at MIT IO Lunch.</p>
-        </li>
-        <li>
-          <h3><a href="https://economics.uq.edu.au/files/54597/672.pdf">A Secret Worth Keeping? Bid Cap Design in Budget-Constrained Procurement Auctions</a></h3>
-          <p class="authors">with Lana Friesen and Ian A. MacKenzie</p>
-          <p class="paper-description">In a laboratory experiment, we find that procurement auctions are more cost-effective when buyers disclose the bid cap than when they keep it secret.</p>
-          <div class="materials">
-            <details class="abstract">
-              <summary aria-label="Abstract for A Secret Worth Keeping">Abstract</summary>
-              <p>This article investigates the existence of bid caps in budget-constrained procurement auctions. We analyze the design and (non)disclosure of a bid cap and how this impacts aggregate market outcomes and strategic bidding behavior in a budget-constrained environment. We use a laboratory experiment to analyze two potential bid cap designs—a disclosed versus undisclosed bid cap—as well as comparing both to a baseline case without a bid cap. We find adoption of either a disclosed or non-disclosed cap significantly improves cost effectiveness. A non-disclosed cap, however, significantly increases the information rent to participants and, consequently, performs relatively worse than a disclosed cap. We consider two common but distinct auction formats (discriminatory ‘pay-your-bid’ and a uniform price) and show that a discriminatory auction improves cost effectiveness compared to a uniform-price auction when the cap is disclosed. Our findings have important policy implications that demonstrate the benefits of implementing bid caps for improving budgetary cost-effectiveness while highlighting potential tradeoffs between efficiency and worsening information rents.</p>
-            </details>
-            <a href="https://economics.uq.edu.au/files/54597/672.pdf" aria-label="Paper PDF for A Secret Worth Keeping? Bid Cap Design in Budget-Constrained Procurement Auctions">Paper ↗</a>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Works in progress</h2>
-      <ul role="list">
-        <li>
-          <h3>How Far Can Firms Push Product Claims? Demand, Attention, and Strategic Representation</h3>
-          <p class="paper-description">I study when competition and consumer attention keep firms from exaggerating product claims.</p>
-          <p class="presentation">Presented at MIT Research Seminar in Marketing.</p>
-        </li>
-        <li>
-          <h3>AI Assistance and Misperceived Learning</h3>
-          <p class="authors">with Eric Gao</p>
-          <p class="paper-description">We study whether following an AI-generated solution leads people to overestimate their ability to solve similar problems on their own.</p>
-        </li>
-        <li>
-          <h3>Emotions, Attention, and Decision-Making</h3>
-          <p class="authors">with Benjamin Enke</p>
-          <p class="paper-description">We study how emotions connect past experience to attention and choice.</p>
-        </li>
-        <li>
-          <h3>Automation and the Incentive Value of Human Work</h3>
-          <p class="paper-description">I study when firms keep tasks they could automate because it’s easier to reward workers for learning on the job than for training separately.</p>
-        </li>
-        <li>
-          <h3>AI and Skill Development in Frontline Health Work</h3>
-          <p class="authors">with Madhavi Jha and Lauren Rice</p>
-          <p class="paper-description">We plan to test whether AI feedback during training helps community health workers in India counsel patients on their own in unfamiliar situations.</p>
-        </li>
-        <li>
-          <h3>Barriers to Care and AI-Assisted Follow-Through</h3>
-          <p class="authors">with Zachary Wojtowicz</p>
-          <p class="paper-description">We plan to test whether AI support tailored to the barriers patients face improves follow-up care for diabetic retinopathy beyond standard reminders and information.</p>
-        </li>
-        <li>
-          <h3>Modern Slavery</h3>
-          <p class="authors">with Ian Jewitt</p>
-          <p class="paper-description">We model how people weigh the risks of migration and how uncertainty can leave them vulnerable to trafficking.</p>
-        </li>
-        <!--
-          <li>
-            <span class="paper-title">Commitment Cascades</span> (with Eric Gao)
-            <p class="paper-description">A model of delayed commitment demand in which naive present-biased agents update from failed intentions, generating cross-environment cascades in sophistication and take-up.</p>
-          </li>
-          -->
-      </ul>
-    </section>
-
-    <section>
-      <h2>Course notes</h2>
-      <ul role="list">
-        <li>
-          <h3>14.281 Contract Economics</h3>
-          <p class="authors">MIT, Fall 2025 · <a href="/14.281_contract_theory_notes.pdf">Lecture notes (PDF)</a></p>
-          <p class="paper-description">Notes I compiled based on lectures by Ian Ball. All errors are my own.</p>
-        </li>
-      </ul>
-    </section>
-
+    <p class="research-link"><a href="research.html">View my research →</a></p>
     <footer>Last updated December 2026</footer>
   </main>
 </body>
