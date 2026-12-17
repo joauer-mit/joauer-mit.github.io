@@ -29,7 +29,7 @@ a, summary {
 }
 a:hover, summary:hover { text-decoration: underline 2px var(--gold); text-underline-offset: .23em; }
 :focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
-.site-nav .bar, .pages, .contact, .jump, .paper-file {
+.site-nav .bar, .pages, .jump, .paper-file {
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
@@ -63,7 +63,33 @@ footer { margin-top: 4.5rem; color: var(--muted); font: 400 .875rem/1.5 var(--sa
 .bio { grid-column: 1; }
 .bio p + p { margin-top: 1rem; }
 .contact, .jump { gap: .7rem 1.65rem; }
-.contact { margin-top: 1.6rem; }
+.contact {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  align-items: center;
+  justify-items: start;
+  margin-top: 1.6rem;
+}
+.contact-detail {
+  display: inline-flex;
+  align-items: center;
+  gap: .42rem;
+  padding-block: .25rem;
+  color: var(--muted);
+  font-size: .95rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.contact-detail:hover { color: var(--blue); }
+.contact-detail svg {
+  width: 1.15em;
+  height: 1.15em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .research-link, .download { text-decoration-color: var(--gold); text-decoration-thickness: 2px; }
 .personal {
   display: grid;
@@ -130,8 +156,9 @@ time { font-size: .9rem; }
   h3 { font-size: 1.18rem; }
   section[id], footer { margin-top: 2.6rem; }
 }
-@media (max-width: 27rem) {
-  .research-link { flex-basis: 100%; }
+@media (max-width: 20rem) {
+  .contact { column-gap: .7rem; font-size: .93rem; }
+  .contact-detail { font-size: .88rem; }
 }
 @media (max-width: 22rem) {
   .paper-tools { display: block; }
